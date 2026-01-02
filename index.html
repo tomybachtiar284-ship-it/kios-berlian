@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kios Berlian - Belanja Hemat & Transfer Kilat</title>
+    <meta name="description"
+        content="Belanja sembako murah dan berkualitas. Jasa transfer uang kilat ke semua bank dan e-wallet.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <div class="logo-icon" role="img" aria-label="Kios Berlian Logo"></div>
+                <span class="brand-name">Kios<span class="text-primary">Berlian</span></span>
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#catalog">Katalog</a></li>
+                <li><a href="#transfer">Jasa Transfer</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Belanja Hemat & <br><span class="text-gradient">Kirim Uang Kilat</span></h1>
+                <p>Solusi lengkap kebutuhan harian Anda. Sembako berkualitas dengan harga terbaik, plus layanan transfer
+                    uang yang aman dan cepat.</p>
+                <div class="hero-buttons">
+                    <a href="#catalog" class="btn btn-primary"><i class="fa-solid fa-cart-shopping"></i> Belanja
+                        Sekarang</a>
+                    <a href="#transfer" class="btn btn-outline"
+                        data-tooltip="Pengiriman uang hanya bisa offline, datang langsung ke toko Kios Berlian sesuai alamat"><i
+                            class="fa-solid fa-paper-plane"></i> Kirim Uang</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>Proses <br><strong>Cepat</strong></span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Aman & <br><strong>Terpercaya</strong></span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-tags"></i>
+                        <span>Harga <br><strong>Bersaing</strong></span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="hero-bg.jpg" alt="Sembako dan Transfer" class="hero-img-main">
+                <div class="floating-card card-1">
+                    <i class="fa-solid fa-check-circle text-success"></i>
+                    <div>
+                        <small>Transfer Berhasil</small>
+                        <strong>Rp 1.000.000</strong>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fa-solid fa-box text-primary"></i>
+                    <div>
+                        <small>Stok Tersedia</small>
+                        <strong>Lengkap</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Katalog Produk</h2>
+                <p class="section-subtitle">Penuhi kebutuhan dapur Anda dengan produk pilihan</p>
+            </div>
+
+            <div class="catalog-grid" id="product-list">
+                <!-- Products will be loaded here by JS -->
+                <div class="loading-spinner">
+                    <i class="fa-solid fa-spinner fa-spin"></i> Memuat produk...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transfer Service Section -->
+    <section id="transfer" class="section">
+        <div class="container">
+            <div class="transfer-wrapper">
+                <div class="transfer-content">
+                    <h2 class="section-title">Jasa Transfer Uang</h2>
+                    <p>Kirim uang ke semua rekening bank dan e-wallet (DANA, OVO, GoPay, ShopeePay) tanpa perlu rekening
+                        bank sendiri.</p>
+
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check-circle text-primary"></i> <span>Transfer ke semua Bank (BCA,
+                                BRI, BNI, Mandiri, dll)</span></li>
+                        <li><i class="fa-solid fa-check-circle text-primary"></i> <span>Top Up E-Wallet Instan</span>
+                        </li>
+                        <li><i class="fa-solid fa-clock text-primary"></i> <span>Proses 5-10 menit cair</span></li>
+                        <li><i class="fa-solid fa-receipt text-primary"></i> <span>Bukti transfer resmi</span></li>
+                    </ul>
+
+                    <div class="admin-fee-info">
+                        <div class="fee-icon">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+                        <div>
+                            <h4>Biaya Admin Transparan</h4>
+                            <p>Mulai dari <strong>Rp 5.000</strong> per transaksi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transfer-calculator card">
+                    <div class="card-header">
+                        <h3>Simulasi Biaya</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="form-group">
+                            <label for="transferAmount">Mau kirim berapa?</label>
+                            <div class="input-group">
+                                <span class="currency">Rp</span>
+                                <input type="number" id="transferAmount" placeholder="Contoh: 500000" min="10000">
+                            </div>
+                        </div>
+
+                        <div class="calc-results">
+                            <div class="calc-row">
+                                <span>Nominal Transfer</span>
+                                <span id="displayAmount">Rp 0</span>
+                            </div>
+                            <div class="calc-row">
+                                <span>Biaya Admin</span>
+                                <span id="displayFee" class="text-danger">Rp 0</span>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="calc-row total">
+                                <span>Total Bayar</span>
+                                <span id="displayTotal">Rp 0</span>
+                            </div>
+                        </div>
+
+                        <button id="waButton" class="btn btn-whatsapp btn-block mt-3">
+                            <i class="fa-brands fa-whatsapp"></i> Lanjut ke WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <div class="about-container text-center">
+                <div class="about-content" style="max-width: 800px; margin: 0 auto;">
+                    <h2 class="section-title">Tentang Kami</h2>
+                    <p class="lead">Melayani Sepenuh Hati Sejak 2020</p>
+                    <p>Kios Berlian hadir untuk memudahkan masyarakat dalam memenuhi kebutuhan pokok sehari-hari.
+                        Kami berkomitmen menyediakan produk berkualitas dengan harga yang terjangkau bagi semua
+                        kalangan.</p>
+                    <p>Selain itu, kami memahami kebutuhan akan layanan keuangan yang inklusif. Layanan transfer tunai
+                        kami membantu mereka yang tidak memiliki rekening bank untuk tetap bisa mengirim uang ke
+                        keluarga atau rekan bisnis dengan mudah dan aman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Lokasi Kami</h2>
+                <p class="section-subtitle">Kunjungi toko kami secara langsung</p>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!4v1767335913689!6m8!1m7!1sITHrfLD39aqMhbjbNfa8KA!2m2!1d-0.931770722017035!2d119.8710679384152!3f87.8987569466273!4f0.530610152509098!5f0.7820865974627469"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section footer-cta">
+        <div class="container text-center">
+            <h2>Butuh Bantuan?</h2>
+            <p>Admin kami siap membantu Anda setiap hari pukul 08:00 - 21:00 WIB</p>
+            <a href="https://wa.me/6282271579256" target="_blank" class="btn btn-light btn-lg mt-3">
+                <i class="fa-brands fa-whatsapp"></i> Chat Admin Sekarang
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo-footer">Kios<span>Berlian</span></a>
+                    <p>Solusi belanja hemat dan kirim uang cepat.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#catalog">Katalog</a></li>
+                        <li><a href="#transfer">Jasa Transfer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-map-marker-alt"></i> Kota Palu, Indonesia</li>
+                        <li><i class="fa-brands fa-whatsapp"></i> 0822-7157-9256</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KiosBerlian.com All rights reserved.</p>
+                <div class="admin-link">
+                    <a href="admin.html" class="text-muted"><small>Admin Login</small></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
